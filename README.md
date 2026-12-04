@@ -39,9 +39,9 @@ You can request an **executive showcase**, **developer resume**, or **metrics-fi
 
 This repository contains a Claude skill written in Markdown, with YAML frontmatter defining its name and description.
 
-- [SKILL.md](resume-ready-skill/SKILL.md): Main instructions, extraction workflow, bullet rules, and examples.
-- [Drive folder configuration](resume-ready-skill/context/README.md): Stores the shared folder link for the skill. Project evidence stays in Google Drive.
-- [metric-ideas.md](resume-ready-skill/references/metric-ideas.md): Suggested metrics for websites, AI automation, internal tools, archives, and marketing sites, including projects without users yet.
+- [SKILL.md](skills/resume-ready-skill/SKILL.md): Main instructions, extraction workflow, bullet rules, and examples.
+- [Drive folder configuration](skills/resume-ready-skill/context/README.md): Stores the shared folder link for the skill. Project evidence stays in Google Drive.
+- [metric-ideas.md](skills/resume-ready-skill/references/metric-ideas.md): Suggested metrics for websites, AI automation, internal tools, archives, and marketing sites, including projects without users yet.
 
 There is no application build or local server to run.
 
@@ -56,7 +56,7 @@ There is no application build or local server to run.
 
 1. Download or clone this repository. Make any edits. Compress the `resume-ready-skill` folder into `resume-ready-skill.zip`.
 2. Sign in to Claude and connect Google Drive in Claude under **Customize > Connectors** and enable it in the chat. Use your UFL Google account.
-3. Resume Ready uses the shared folder in [the folder configuration](resume-ready-skill/context/README.md). To change the folder for an installation, update the `Drive folder URL` field before packaging. If you updated the default folder URL, rebuild the ZIP from the repository root with PowerShell. The packaged skill contains its instructions and writing guides.
+3. Resume Ready uses the shared folder in [the folder configuration](skills/resume-ready-skill/context/README.md). To change the folder for an installation, update the `Drive folder URL` field before packaging. If you updated the default folder URL, rebuild the ZIP from the repository root with PowerShell. The packaged skill contains its instructions and writing guides.
 
    ```powershell
    Compress-Archive -LiteralPath ./resume-ready-skill -DestinationPath ./resume-ready-skill.zip -Force
@@ -113,3 +113,4 @@ Developed 3 pages and 4 features for a non profit supporting UF Latino students 
 ## Contact
 
 **Project Lead:** Hiral Shukla via Slack or [hiralshukla@ufl.edu](mailto:hiralshukla@ufl.edu)
+
