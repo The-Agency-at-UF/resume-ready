@@ -5,5 +5,18 @@
   "author": {
     "name": "The Agency at UF"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "displayName": "Resume Ready",
+  "homepage": "https://theagency.jou.ufl.edu/",
+  "repository": "https://github.com/The-Agency-at-UF/resume-ready",
+  "documentationUrl": "https://github.com/The-Agency-at-UF/resume-ready/blob/main/README.md",
+  "supportUrl": "https://github.com/The-Agency-at-UF/resume-ready/blob/main/README.md#contact",
+  "keywords": [
+    "resume",
+    "resume-writing",
+    "career-development",
+    "students",
+    "project-accomplishments"
+  ],
+  "privacyPolicyUrl": "https://github.com/The-Agency-at-UF/resume-ready/blob/main/PRIVACY.md"
 }

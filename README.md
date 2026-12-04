@@ -110,7 +110,12 @@ Developed 3 pages and 4 features for a non profit supporting UF Latino students 
 4. On the GitHub PR page, click **Files changed** and leave inline comments on specific lines
 5. Submit your review as **Approve**, **Request changes**, or **Comment**
 
+## Privacy
+
+See the [Resume Ready Privacy Policy](PRIVACY.md) for information about documents and personal information used with the skill.
+
 ## Contact
 
 **Project Lead:** Hiral Shukla via Slack or [hiralshukla@ufl.edu](mailto:hiralshukla@ufl.edu)
+
 
