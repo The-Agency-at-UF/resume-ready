@@ -1,0 +1,9 @@
+{
+  "name": "resume-ready",
+  "version": "1.0.0",
+  "description": "Generate concise, evidence-based resume bullets from Agency project documents.",
+  "author": {
+    "name": "The Agency"
+  },
+  "license": "MIT"
+}
