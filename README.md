@@ -1,8 +1,6 @@
-# Resume Ready
+﻿# Resume Ready
 
 A Claude skill that helps students turn their work on Agency projects into concise, business-focused resume bullets.
-
-![Resume Ready](image.png)
 
 ## Table of Contents
 
